@@ -250,9 +250,7 @@ Use case: productivity-visual. Create a premium editorial technical illustration
 
 처음 하는 사용자가 길잡이를 따라 한 판을 끝내는 튜토리얼 전체 과정이다. 진술 비교, 캐묻기, 수첩 적기, 변호, 투표, 기권, 밤 점치기, 행적표, 점괘 공개, 의심 제기를 차례로 거쳐 마을 승리로 끝난다. 클릭할 때마다 한 장면씩 넘어가며 전체 길이는 약 6분이다.
 
-<p align="center">
-  <img src="docs/presentation/changgui-tutorial-demo.webp" alt="창귀 튜토리얼 시연: 길잡이 족제비의 안내에 따라 진술 비교부터 마지막 투표까지 진행하는 화면" width="900">
-</p>
+https://github.com/user-attachments/assets/4349d9ed-6cb2-4b4f-987f-8e619200a266
 
 ## 한 줄 회고
 
