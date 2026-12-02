@@ -13,7 +13,8 @@
 9. [코드와 문서 찾기](#코드와-문서-찾기)
 10. [변경 제출과 병합](#변경-제출과-병합)
 11. [발표 자료](#발표-자료)
-12. [한 줄 회고](#한-줄-회고)
+12. [시연 영상](#시연-영상)
+13. [한 줄 회고](#한-줄-회고)
 
 ## 프로젝트 소개
 
@@ -243,6 +244,14 @@ Use case: productivity-visual. Create a premium editorial technical illustration
   <a href="https://docs.google.com/presentation/d/1Pyb255HfLd-p7O-wabPb-6uGhEn58MEwjWVI77puqrE/edit?slide=id.p1#slide=id.p1">
     <img src="docs/presentation/changgui-slides-button.svg" alt="창귀 발표 자료를 Google Slides에서 열기">
   </a>
+</p>
+
+## 시연 영상
+
+처음 하는 사용자가 길잡이를 따라 한 판을 끝내는 튜토리얼 전체 과정이다. 진술 비교, 캐묻기, 수첩 적기, 변호, 투표, 기권, 밤 점치기, 행적표, 점괘 공개, 의심 제기를 차례로 거쳐 마을 승리로 끝난다. 클릭할 때마다 한 장면씩 넘어가며 전체 길이는 약 6분이다.
+
+<p align="center">
+  <img src="docs/presentation/changgui-tutorial-demo.webp" alt="창귀 튜토리얼 시연: 길잡이 족제비의 안내에 따라 진술 비교부터 마지막 투표까지 진행하는 화면" width="900">
 </p>
 
 ## 한 줄 회고
